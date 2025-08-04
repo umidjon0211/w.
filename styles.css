@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    color: black;
+}
+
+.navbar {
+    display: flex;
+    /* border: 1px solid aqua; */
+    width: 65%;
+    height: 100px;
+    margin: 0 auto;
+    justify-content: space-between;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.navbar ul li a {
+    font-size: 17px;
+}
+
+.navbar img {
+    height: 60px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    margin-left: 450px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    margin-top: 15px;
+}
+
+.foter1 img {
+    width: 980px;
+    /* height: ; */
+    object-fit: cover;
+    margin-left: -70px;
+}
+
+
+.new-box {
+    margin-left: -14px;
+    background-color: #00001a;
+    color: white;
+    padding: 30px 25px;
+    height: 101%;
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    display: flex;
+}
+
+.new-box h2 {
+    color: orange;
+    font-size: 40px;
+}
+
+
+.new-item h3 {
+    font-size: 20px;
+    color: white;
+    margin-bottom: 5px;
+    cursor: pointer;
+}
+
+.new-item h3:hover {
+    color: orange;
+}
+
+.new-item p {
+    font-size: 20px;
+    color: #c5c5c5;
+}
+
+hr {
+    border: 1px solid #333;
+}
+
+.brig h1 {
+    margin-top: -230px;
+    margin-left: -75px;
+    font-size: 65px;
+    font-weight: 900;
+    width: -2000px;
+}
+
+.brig {
+    display: flex;
+    /* gap: 100px; */
+}
+.brig-title {
+    margin-top: -225px;
+    margin-left: 150px;
+}
+
+.brig-title p {
+    /* color: rgb(rgb(236, 229, 229)); */
+    font-size: 22px;
+    font-weight: 300;
+    /* margin-left: 100px; */
+}
+
+.brig-title button{
+    margin-top: 50px;
+    padding: 15px 40px;
+    border: none;
+    color: black;
+    background-color: #f82f20;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.cards {
+    margin-left: -1020px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* border: 2px solid black; */
+    margin-top: 60px;
+    margin-bottom: 90px;
+    gap: 170px;
+}
+.cards .card{
+    /* width: 400px;     */
+    display: flex;
+    height: 200px;
+}
+
+.cards .card img {
+    width: 160px;
+    margin-right: 20px;
+}
+.cards .card h1 {
+    margin-top: -10px;
+    color: #f82f20;
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.cards .card h2 {
+    margin-bottom: 15px;
+    font-weight: 1000;
+}
+
+.cards .card p {
+    font-size: 19px;
+}
+.cards .card p:last-child{
+    margin-top: 11px;
+}
